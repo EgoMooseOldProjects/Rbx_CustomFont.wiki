@@ -78,7 +78,7 @@ Yay! You've done all the tricky stuff! Now all you have to do is get it on the s
 
 Simply go to the develop tab, then decals and upload the images that the python file created. You can name the files whatever you'd like but keep note of the atlas number as it's important to organize the order so that Rbx_CustomFont can't places the character's correctly.
 
-** Building the module **
+** Building the template module **
 
 Next hop into studio and create a new module. From there paste in the fontTemplate_Module code. Now all you have to do it fill it out.
 
@@ -100,5 +100,7 @@ Finally be sure to fill out the information at the top. Make sure to give credit
 ![Screenshot](http://i.imgur.com/wyX5ODo.png)
 
 ## Final product!
+
+From there we place the font template module underneath the Rbx_CustomFont module and then it can be used!
 
 ![Screenshot](http://i.imgur.com/GR3LshG.png)
