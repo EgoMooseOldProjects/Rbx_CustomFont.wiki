@@ -11,9 +11,9 @@ Label, Button and Box all require the same parameter, the font name you plan on 
 ```Lua
 local fonts = require(some_location.rbx_CustomFont);
 
-local sprite_label = fonts.Label("Times New Roman");
-local sprite_box = fonts.Box("Times New Roman");
-local sprite_button = fonts.Button("Times New Roman");
+local sprite_label = fonts.Label("Roboto");
+local sprite_box = fonts.Box("Roboto");
+local sprite_button = fonts.Button("Roboto");
 ```
 
 Replace on the other hand requires two parameters, the font name and the object you're replacing:
@@ -22,7 +22,7 @@ Replace on the other hand requires two parameters, the font name and the object 
 local label = Instance.new("TextLabel");
 local fonts = require(some_location.rbx_CustomFont);
 
-label = fonts.Replace("Times New Roman", label);
+label = fonts.Replace("Roboto", label);
 ```
 
 ## Integration
@@ -32,7 +32,7 @@ Sprite text objects when used and called in scripts aren't actually objects. In 
 ```Lua
 local fonts = require(some_location.rbx_CustomFont);
 
-local label = fonts.Label("Times New Roman");
+local label = fonts.Label("Roboto");
 label.Text = "Hello world!";
 label.Size = UDim2.new();
 label.Position = UDim2.new(0.5, 0, 0.5, 0);
@@ -43,7 +43,7 @@ However, it's important to remember that in the above case "label" is in fact a 
 ```Lua
 local fonts = require(some_location.rbx_CustomFont);
 
-local label = fonts.Label("Times New Roman");
+local label = fonts.Label("Roboto");
 print(label); -- table: XXXXXXXX
 Instance.new("Part", label); -- Error!
 ```
@@ -53,7 +53,7 @@ Now you might be wondering, "Ego, sometimes I need to access the actual object!"
 ```Lua
 local fonts = require(some_location.rbx_CustomFont);
 
-local label = fonts.Label("Times New Roman");
+local label = fonts.Label("Roboto");
 print(label()); -- TextLabel
 Instance.new("Part", label()); -- Success!
 ```
