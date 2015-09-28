@@ -1,5 +1,3 @@
-# Rbx_CustomFont - API documentation
-
 ## Creating a sprite text object
 
 Calling this module will return a table that contains four functions:
