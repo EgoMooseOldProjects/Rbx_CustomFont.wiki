@@ -29,6 +29,14 @@ I personally have a windows computer so there instructions are written for windo
 
 ## Making a font
 
+### Getting Rbx_Custom font
+
+If you haven't done so already make sure to download this project. It has important files that you will need to build your own font.
+
+You can download it [here](https://github.com/EgoMoose/Rbx_CustomFont/archive/master.zip).
+
+### Rendering the font
+
 The first thing you want to do when making a font is to get a font. One website I can suggest is [fontsquirrel](http://www.fontsquirrel.com/) and it's what I'll be using in this tutorial.
 
 Once you've selected a font and downloaded either a True Type Font (.ttf) or a Open Type Font (.otf) you can open up gdx-fontpack and drag and drop the file into it. [This](http://www.fontsquirrel.com/fonts/yellowtail) is the font I picked.
@@ -48,3 +56,49 @@ My recommendation is to use the default sizes that Roblox currently [uses](http:
 ![Screenshot](http://i.imgur.com/VBumGJl.png)
 
 Once you've set all that up. Just hit save!
+
+### Preparing for Rbx_CustomFont
+
+As you may or may not know the file in its current format has 1 or 2 problems depending on your gdx-fontpack settings.
+
+1. The image with all the characters on it may be too large to upload to Roblox.
+2. If you're familiar with roblox's gui system you'll know it's not the most accurate thing in the world and we need accuracy to place the characters in their current form.
+
+The Python file that was included in this package (called "atlasPacker.py") luckily will solve both these problem for us. Simply place it in the folder you saved all the font rendering stuff to and run it.
+
+If you did it right it'll provide you with some atlases (the amount depends on the font/sizes) and a .fnt file that houses some json data for Rbx_CustomFont to use.
+
+![Screenshot](http://i.imgur.com/pLtceLw.png)
+
+### Final steps!
+
+Yay! You've done all the tricky stuff! Now all you have to do is get it on the site and prepare the module.
+
+** Uploading to the site **
+
+Simply go to the develop tab, then decals and upload the images that the python file created. You can name the files whatever you'd like but keep note of the atlas number as it's important to organize the order so that Rbx_CustomFont can't places the character's correctly.
+
+** Building the module **
+
+Next hop into studio and create a new module. From there paste in the fontTemplate_Module code. Now all you have to do it fill it out.
+
+For the atlases table simply keep creating new lines with the next index that corresponds to the order of the atlas images. So for example,
+
+```Lua
+local atlases = {
+	[1] = "atlas_0 imgId";
+	[2] = "atlas_1 imgId";
+	[3] = "atlas_2 imgId"
+	-- etc, as need be...
+};
+```
+
+For the json string simply open up the generated .fnt file with notepad or some text editor. Select all of its contents and then paste it in between the two square brackets.
+
+Finally be sure to fill out the information at the top. Make sure to give credit to the actual creator of the font! The link portion is there to allow you to post a link to a model where you might upload this module if you choose to do so.
+
+![Screenshot](http://i.imgur.com/wyX5ODo.png)
+
+## Final product!
+
+![Screenshot](http://i.imgur.com/GR3LshG.png)
