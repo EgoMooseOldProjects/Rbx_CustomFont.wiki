@@ -60,6 +60,10 @@ Instance.new("Part", label()); -- Success!
 
 This also affects methods but more on that below.
 
+**A note on sizes:**
+
+If the font you're using doesn't have the exact same font sizes available as the enums offered [here](http://wiki.roblox.com/index.php?title=API:Enum/FontSize). You will have to use the FontPx property. If you do have those exact font sizes then you will be able to use the FontSize property and the physical FontPx property will hide itself meaning you can still use it in scripts but not in physical number value.
+
 ## Methods
 
 As I just mentioned above sprite text objects are tables. That means that if we want to call methods that are attached to their "real object" (meaning their physcial representaion) we have to normally call the sprite text object with brackets. Hoever, there are a few methods I've writtent that can be used directly on the sprite text object as they're better suited to the uniqueness of the object.
