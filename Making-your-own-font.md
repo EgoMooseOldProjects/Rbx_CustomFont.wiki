@@ -28,3 +28,23 @@ I personally have a windows computer so there instructions are written for windo
 [gdx-fontpack](https://github.com/mattdesl/gdx-fontpack) is really easy to setup all you need is Java and then you can run the jar file like you would any other program. Regardless most information on dowloading and setup can be found on the gdx-fontpack github page.
 
 ## Making a font
+
+The first thing you want to do when making a font is to get a font. One website I can suggest is [fontsquirrel](http://www.fontsquirrel.com/) and it's what I'll be using in this tutorial.
+
+Once you've selected a font and downloaded either a True Type Font (.ttf) or a Open Type Font (.otf) you can open up gdx-fontpack and drag and drop the file into it. [This](http://www.fontsquirrel.com/fonts/yellowtail) is the font I picked.
+
+Now this is a very important step as if you render the font wrong and continue from this point forward it's probably not going to look good. Make sure you follow these "rules" when creating a font.
+
+1. gdx-fontpack supports multiple fonts in the same texture. We do not need that feature. Only one font at a time!
+2. Make sure there's a lot of padding! Especially if you have shadows, they will get cut off and look terrible if you don't have enough room. I personally pad 5 pixels on every side but feel free to use as much as you need.
+3. You need to get all the text onto a single image. It doesn't matter how big or oddly shaped the image is. It just needs to be on one image, so make sure to set the size accordingly.
+4. You can name the font whatever you want but make sure you save it into a new folder by itself.
+5. Make sure you use XML as the format.
+
+**A note on sizes:**
+
+My recommendation is to use the default sizes that Roblox currently [uses](http://wiki.roblox.com/index.php?title=API:Enum/FontSize). However, you are free to use whatever sizes you want assuming the size can fit all its characters onto a single 1024x1024 size image. The advantage to using the Roblox default is that the objects you create with that font will be able to work seamlessly with the FontSize property. Otherwise you'll have to use FontPx (which is still available if you pick the default sizes).
+
+![Screenshot](http://i.imgur.com/VBumGJl.png)
+
+Once you've set all that up. Just hit save!
