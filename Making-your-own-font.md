@@ -8,7 +8,7 @@ I use Python 3.4.3. You're welcome to try to use any future versions of python b
 
 ### Installing pillow
 
-In order for the python code to actually work we're going to need [pillow]() which is is an imaging library for python. This lets the code crop, copy, and create images which is needed when generating a font for Rbx_CustomFont usage.
+In order for the python code to actually work we're going to need [pillow](https://github.com/python-pillow/Pillow) which is is an imaging library for python. This lets the code crop, copy, and create images which is needed when generating a font for Rbx_CustomFont usage.
 
 **Steps:**
 
