@@ -74,9 +74,9 @@ As I just mentioned above sprite text objects are tables. That means that if we 
   - Since the lettering in the text is made up of multiple sprites and the custom properties are children of the text object, using the normal method would clear the text as well. This removes all children unrelated to the custom object.
 - :GetChildren()
   - Similar to above this gathers all children unrelated to the custom object.
-- :UnSprite()
+- :Revert()
   - Makes the object normal text again. 
-  - NOTE: This method is still in testing and is subject to change. Use with caution.
+  - Also returns the unwrapped object. Make sure to set this to the variable you're using.
 
 Remember you can still use any of the default methods as long as you call them on the "real object".
 
