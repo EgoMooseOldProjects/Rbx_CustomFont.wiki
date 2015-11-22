@@ -1,3 +1,5 @@
+# Rbx_CustomFont
+
 ## Information
 
 #### Description
@@ -8,7 +10,6 @@ Roblox's font system is severly lacking when it comes to choices of size and loo
 
 Pretty much anything the current font system can do with the exclusion of:
 - Text stroke
-- [Background transparency](http://anaminus.tumblr.com/post/38580091687/on-the-order-of-roblox-guis)
 
 Here is an example of what it can do:
 ![Screenshot](http://i.imgur.com/ubxLZAc.png)
@@ -17,7 +18,7 @@ Here is an example of what it can do:
 
 #### Using the module
 
-If you plan to simply use the module and have no intention of using any fonts other than those created by myself and/or other users than things will be very easy for you assuming you have any experience modifying/creating normal GUI objects in roblox.
+If you plan to simply use the module and have no intention of using any fonts other than those created by myself and/or other users then things will be very easy for you assuming you have any experience modifying/creating normal GUI objects in roblox.
 
 Please read [this](https://github.com/EgoMoose/Rbx_CustomFont/wiki/API) for more information on API. 
 
@@ -29,3 +30,7 @@ Now if you plan on making your own font there are a few extra steps that you nee
 - [gdx-fontpack](https://github.com/mattdesl/gdx-fontpack) - A bitmap font packing tool (Requires Java).
 
 For more on this process read [this](https://github.com/EgoMoose/Rbx_CustomFont/wiki/Making-your-own-font).
+
+## Can I use this for my own project!
+
+Absolutely! Just make sure to read the [license](https://github.com/EgoMoose/Rbx_CustomFont/blob/master/LICENSE).
