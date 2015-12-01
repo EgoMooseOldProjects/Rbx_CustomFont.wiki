@@ -1,3 +1,6 @@
+Video tutorial:
+http://youtu.be/etyje2ly3KU
+
 ## Installing
 
 ### Installing python
