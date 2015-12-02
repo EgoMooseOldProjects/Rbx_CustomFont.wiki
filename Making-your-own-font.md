@@ -1,3 +1,11 @@
+## Video
+
+I have created a video tutorial based on a few requests. 
+
+You can watch it here:
+
+https://www.youtube.com/watch?v=etyje2ly3KU
+
 ## Setup
 
 You will need the following prerequisites to build your own font.
