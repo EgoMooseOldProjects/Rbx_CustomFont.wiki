@@ -106,6 +106,8 @@ local atlases = {
 
 Finally, open up the generated .fnt file in some text editor such as notepad, select all the contents, and copy/paste the text in-between the double square brackets beside the json variable.
 
+You can find my example of Yellowtail [here](https://github.com/EgoMoose/Rbx_CustomFont/blob/master/fonts/Yellowtail.lua).
+
 Congrats you're done!
 
 ![done](http://i.imgur.com/dnEWBZd.png)
