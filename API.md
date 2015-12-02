@@ -27,7 +27,7 @@ label = fonts.Replace("Roboto", label);
 
 ## Integration
 
-Sprite text objects when used and called in scripts aren't actually objects. In reality they're tables pretending to be objects. This is a good thing though! With tables metamethods can be invoked and the module can make your experience almost seamless when working with sprite text objects. That means you can interact with a sprite text object like you would with any other text object.
+Sprite text objects when used and called in scripts aren't actually text objects. In reality they're userdata pretending to be text objects. This is a good thing though! With userdata metamethods can be invoked and the module can make your experience almost seamless when working with sprite objects. That means you can interact with a sprite text object like you would with any other text object.
 
 ```Lua
 local fonts = require(some_location.rbx_CustomFont);
@@ -38,23 +38,21 @@ label.Size = UDim2.new();
 label.Position = UDim2.new(0.5, 0, 0.5, 0);
 ```
 
-However, it's important to remember that in the above case "label" is in fact a table and not actually a physical object. Which means we can't treat it as such...
+However, it's important to remember that in the above case "label" is in fact just userdata and not actually a physical object. Which means we can't treat it as such...
 
 ```Lua
 local fonts = require(some_location.rbx_CustomFont);
 
 local label = fonts.Label("Roboto");
-print(label); -- table: XXXXXXXX
 Instance.new("Part", label); -- Error!
 ```
 
-Now you might be wondering, "Ego, sometimes I need to access the actual object!". Don't worry I thought of that. In order to call the actual physical object we simply call the sprite text object like a function
+this may leave you wondering, "Ego, sometimes I need to access the actual object!". Don't worry I thought of that. In order to call the actual physical object we simply call the sprite text object like a function
 
 ```Lua
 local fonts = require(some_location.rbx_CustomFont);
 
 local label = fonts.Label("Roboto");
-print(label()); -- TextLabel
 Instance.new("Part", label()); -- Success!
 ```
 
@@ -62,11 +60,11 @@ This also affects methods but more on that below.
 
 **A note on sizes:**
 
-If the font you're using doesn't have the exact same font sizes available as the enums offered [here](http://wiki.roblox.com/index.php?title=API:Enum/FontSize). You will have to use the FontPx property. If you do have those exact font sizes then you will be able to use the FontSize property and the physical FontPx property will hide itself meaning you can still use it in scripts but not in physical number value.
+If the font you're using doesn't have the exact same font sizes available as the Enums offered [here](http://wiki.roblox.com/index.php?title=API:Enum/FontSize). You will have to use the FontPx property. If you do have those exact font sizes then you will be able to use the FontSize property otherwise is will be unresponsive.
 
 ## Methods
 
-As I just mentioned above sprite text objects are tables. That means that if we want to call methods that are attached to their "real object" (meaning their physcial representaion) we have to normally call the sprite text object with brackets. Hoever, there are a few methods I've writtent that can be used directly on the sprite text object as they're better suited to the uniqueness of the object.
+As I just mentioned above sprite text objects are custom userdata. That means that if we want to call methods that are attached to their "real object" (meaning their physcial representaion) we have to normally call the sprite text object with brackets. However, there are a few methods I've written that can be used directly on the sprite text object as they're better suited to the uniqueness of the object.
 
 - :Destroy()
   - Simply put the only difference is that this will remove both the object and the wrapped data.
