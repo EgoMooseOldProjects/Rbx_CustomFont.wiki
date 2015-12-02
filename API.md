@@ -80,7 +80,7 @@ Remember you can still use any of the default methods as long as you call them o
 
 ## Properties
 
-The sprite text object has a few custom properties attached to it. These can be access either as a physical value object that's a direct child of the real object or, as a key index in the sprite text object table.
+The sprite text object has a few custom properties attached to it. These can be accessed either as a physical value object that's a direct child of the real object or, as a key index in the sprite text object table.
 
 - Scale
   - Stretches text and shrinks the text. Don't use if you want highquality text.
