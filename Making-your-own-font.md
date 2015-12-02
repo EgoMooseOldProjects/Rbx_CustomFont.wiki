@@ -108,4 +108,6 @@ Finally, open up the generated .fnt file in some text editor such as notepad, se
 
 Congrats you're done!
 
+![done](http://i.imgur.com/dnEWBZd.png)
+
 For information on how to use the Rbx_CustomFont module please read the [API](https://github.com/EgoMoose/Rbx_CustomFont/wiki/API)
