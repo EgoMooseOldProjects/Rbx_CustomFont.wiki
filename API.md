@@ -72,6 +72,8 @@ As I just mentioned above sprite text objects are custom userdata. That means th
   - Since the lettering in the text is made up of multiple sprites and the custom properties are children of the text object, using the normal method would clear the text as well. This removes all children unrelated to the custom object.
 - :GetChildren()
   - Similar to above this gathers all children unrelated to the custom object.
+- :TextFits()
+  - Returns a true of false value based on whether the text fits on the text object or not.
 - :Revert()
   - Makes the object normal text again. 
   - Also returns the unwrapped object. Make sure to set this to the variable you're using.
