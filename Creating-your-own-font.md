@@ -10,13 +10,13 @@ In order to run this program you are going to need to be able to run the .NET fr
 
 Once you have the tools you are of course going to need a font to use. I recommend the site [fontsquirrel](https://www.fontsquirrel.com/) since it provide a lot of free and easy to access fonts. You can use either .otf or .ttf files.
 
-Once you have your font(s) put them into the tools folder and run RbxFontBuilder. You will be asked for a few inputs, but if you want to use the defaults which is suggested, just leave them blank. After that the program will prompt you for the font(s) you would like to use. Navigate to the tools folder and select all the fonts you would like to generate and press open.
+Once you have your font(s), run RbxFontBuilder in the `tools` folder. Select your font file(s) and output directory in the top two boxes, and modify any settings you'd like (although for most purposes the defaults are highly suggested). Make sure to select _all_ files for the font family you're generating. Finally, press generate!
 
 If everything went alright the program should have generated some images and a Lua file which leads to the next and final step of font setup.
 
 _Note: In the current version the tools will pack fonts of the same family into the same atlas. This means if you had times new roman bold, italic, and regular they would all be packed and prepared as one font._
 
-![example2](http://i.imgur.com/6X8oMxD.gif)
+![example2](http://i.imgur.com/QOMDIeK.gif)
 
 ### Making the font studio accessible
 
@@ -33,7 +33,7 @@ module.atlases = {
 };
 ```
 
-All you have to do is upload all the images the program generated and put their image asset ids in the same index as the as number in the image's name.
+All you have to do is upload all the images the program generated and put their image asset ids in the same index as the as number in the image's name. You can use Game Image Assets as well, but you'll have to use asset IDs to have the font work in other Games.
 
 So here's an example picture of another font I generated:
 
