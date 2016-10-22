@@ -59,6 +59,8 @@ Next head over to the website, go to develop, and then decals. You will notice t
 
 ![Finding asset ids](http://i.imgur.com/a6aDMvJ.gif)
 
+_Note: Some users report issues with the extension when using other Roblox extensions. It's recommended disabling all other roblox extensions temporarily while using the one included in this package to avoid interference._
+
 ### Hard way
 
 If you don't want to use the plugin you're going to have to upload each of the images one by one. After you've done that select the first decal (For example "Roboto_1") and continue to subtract one from its id until you get to the image asset. Once you have that id paste it into its corresponding slot in the table and repeat.
