@@ -1,1 +1,1 @@
-### E
+### Roblox Custom Font by [EgoMoose](https://github.com/EgoMooseOldProjects)
