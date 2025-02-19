@@ -1,1 +1,1 @@
-### Roblox Custom Font by [EgoMoose](https://github.com/EgoMooseOldProjects)1234
+### Roblox Custom Font by [EgoMoose](https://github.com/EgoMooseOldProjects)
